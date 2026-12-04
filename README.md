@@ -2,13 +2,13 @@
 
 Mobile-first static site for stump grinding and gravel work across Southern Oregon.
 
-- Preview: [ty-everett.github.io/ace-contracting](https://ty-everett.github.io/ace-contracting/)
+- Live site: [acecontractingoregon.com](https://acecontractingoregon.com/)
 - Source: `docs/` on `main`. GitHub Pages publishes that directory after a push.
 - Local preview: run `python3 -m http.server 8080 --directory docs` and open `http://localhost:8080`.
 
 ## Contact number
 
-The site uses (458) 226-0779 for calls. To change it, update the three `tel:+14582260779` links and the two visible number labels in `docs/index.html` together. The GitHub Pages preview requests that search engines leave it out of their indexes.
+The site uses (458) 226-0779 for calls. To change it, update the three `tel:+14582260779` links and the two visible number labels in `docs/index.html` together.
 
 ## Assets
 
